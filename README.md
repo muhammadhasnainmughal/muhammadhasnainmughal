@@ -69,7 +69,17 @@ Need a Remote-Work or On-Site Developer?
 </picture>
 
 ---
+## 📊 GitHub Stats:
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=muhammadhasnainmughal&theme=dark&hide_border=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhasnainmughal&layout=compact&theme=dark&hide_border=true)
+
+### ✍️ Random Dev Quote
+
+![Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+---
 
 ## ☕ Support My Work
 
