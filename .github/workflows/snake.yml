@@ -1,4 +1,4 @@
-﻿name: Generate GitHub Contribution Snake
+name: Generate GitHub Contribution Snake
 
 on:
   # Run automatically every 24 hours
